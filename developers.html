@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developers — BirdPe API, Webhooks & SDKs</title>
+<meta name="description" content="Integrate BirdPe payments and smart routing in minutes with REST APIs, signed webhooks and SDKs.">
+<link rel="canonical" href="https://birdpe.com/developers.html">
+<meta name="theme-color" content="#001D55">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BirdPe">
+<meta property="og:title" content="Developers — BirdPe API, Webhooks & SDKs">
+<meta property="og:description" content="Integrate BirdPe payments and smart routing in minutes with REST APIs, signed webhooks and SDKs.">
+<meta property="og:url" content="https://birdpe.com/developers.html">
+<meta property="og:image" content="https://birdpe.com/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "BirdPe", "url": "https://birdpe.com", "logo": "https://birdpe.com/assets/img/birdpe-logo.png", "email": "hello@birdpe.com"}</script>
+</head>
+<body data-page="developers">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="BirdPe home"><img src="assets/img/birdpe-logo.png" alt="BirdPe" width="720" height="202"></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html#products">Products</a><a href="routing.html">Smart Routing</a><a href="developers.html" aria-current="page">Developers</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+    <div class="header-actions">
+      <a class="login" href="https://dashboard.birdpe.com/login">Login</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Get Started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+  <div class="drawer-backdrop" data-close></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-top">
+      <img src="assets/img/birdpe-logo.png" alt="BirdPe" width="720" height="202">
+      <button class="drawer-close" type="button" aria-label="Close menu" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile"><a href="index.html#products">Products<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="routing.html">Smart Routing<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="developers.html" aria-current="page">Developers<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="pricing.html">Pricing<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="contact.html">Contact<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></nav>
+    <div class="drawer-actions">
+      <a class="btn btn-ghost" href="https://dashboard.birdpe.com/login">Login</a>
+      <a class="btn btn-primary" href="contact.html">Get Started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="drawer-meta">Questions? <a href="mailto:hello@birdpe.com">hello@birdpe.com</a></p>
+  </div>
+</div>
+<main id="main">
+<section class="page-hero dark-hero">
+  <div class="dark-grid-bg"></div>
+  <div class="container dev-hero-grid" style="position:relative">
+    <div>
+      <p class="breadcrumbs reveal"><a href="index.html" style="color:#93A9D6">Home</a> <span style="color:#5D74A6">/</span> <span style="color:#C9D6F2">Developers</span></p>
+      <span class="eyebrow reveal d1" style="margin-top:18px"><span class="dot"></span>API v1 · REST + Webhooks</span>
+      <h1 class="reveal d1">Build with BirdPe. <span class="grad-text">Ship in an afternoon.</span></h1>
+      <p class="lead reveal d2">Everything you need to accept payments, route them across gateways and handle payouts. Clear APIs, signed webhooks, a full sandbox and SDKs for your stack.</p>
+      <div class="hero-ctas reveal d2"><a class="btn btn-primary btn-lg" href="#quickstart">Quickstart <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline-light btn-lg" href="#reference">API reference</a></div>
+    </div>
+    <div class="code-window reveal d2" aria-label="Sample API response">
+      <div class="cw-bar" style="padding:12px 16px"><div class="cw-dots"><i></i><i></i><i></i></div><span style="font-family:var(--mono);font-size:12.5px;color:#93A9D6;flex:1">GET /v1/payments/pay_9Hx2Tk7</span></div>
+      <div class="code-body"><pre><code>{
+  "id": "pay_9Hx2Tk7",
+  "status": "captured",
+  "amount": 1499000,
+  "method": "upi",
+  "routed_to": "pg_a",
+  "routing": {
+    "strategy": "success_rate",
+    "score": 0.984,
+    "decision_ms": 4
+  },
+  "attempts": [
+    {
+      "gateway": "pg_a",
+      "status": "captured",
+      "latency_ms": 182
+    }
+  ]
+}</code></pre></div>
+      <div class="ep-line"><span class="method m-get">GET</span>200 OK <span style="margin-left:auto;color:#6EE7B7">38 ms</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quickstart">
+  <div class="container">
+    <div class="section-head reveal"><span class="kicker">Quickstart</span><h2>Your first payment in four steps.</h2><p>Start in the sandbox. Nothing is charged until you switch to live keys.</p></div>
+    <div class="qs">
+      <div class="step reveal"><span class="sn">01</span><h3>Get sandbox keys</h3><p>Create an account and copy your test key ID and secret from the dashboard.</p><pre><code>BIRDPE_KEY_ID=key_test_…
+BIRDPE_KEY_SECRET=sk_test_…</code></pre></div>
+      <div class="step reveal d1"><span class="sn">02</span><h3>Install the SDK</h3><p>Use an official SDK, or call the REST API directly.</p><pre><code>npm install @birdpe/node</code></pre></div>
+      <div class="step reveal d2"><span class="sn">03</span><h3>Create a payment</h3><p>Send the amount in paise, plus an optional routing strategy.</p><pre><code>POST /v1/payments
+{ "amount": 1499000,
+  "routing": { "strategy": "success_rate" } }</code></pre></div>
+      <div class="step reveal d3"><span class="sn">04</span><h3>Handle the webhook</h3><p>Verify the signature and mark the order as paid.</p><pre><code>X-BirdPe-Signature: t=…,v1=…</code></pre></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-ice" id="reference">
+  <div class="container">
+    <div class="section-head reveal"><span class="kicker">API reference</span><h2>Core endpoints</h2><p>Base URL <code style="background:#fff;border:1px solid var(--border);padding:2px 8px;border-radius:6px;font-size:15px">https://api.birdpe.com/v1</code>. Authenticate with HTTP Basic using your key ID and secret.</p></div>
+    <div class="ep-grid">
+      <div class="ep reveal"><div class="ep-top"><span class="method m-post">POST</span><code>/v1/orders</code></div><p>Create an order before checkout to lock the amount and get an order ID.</p><div class="params"><code>amount</code><code>currency</code><code>receipt</code><code>notes</code></div></div>
+      <div class="ep reveal d1"><div class="ep-top"><span class="method m-post">POST</span><code>/v1/payments</code></div><p>Create a payment for an order, with an optional routing strategy and fallbacks.</p><div class="params"><code>order_id</code><code>method</code><code>routing.strategy</code><code>routing.fallback</code></div></div>
+      <div class="ep reveal"><div class="ep-top"><span class="method m-get">GET</span><code>/v1/payments/{id}</code></div><p>Get a payment's status, the gateway it was routed to and every attempt made.</p><div class="params"><code>status</code><code>routed_to</code><code>attempts[]</code></div></div>
+      <div class="ep reveal d1"><div class="ep-top"><span class="method m-post">POST</span><code>/v1/payments/{id}/refunds</code></div><p>Issue a full or partial refund. BirdPe sends it back through the original gateway.</p><div class="params"><code>amount</code><code>speed</code><code>notes</code></div></div>
+      <div class="ep reveal"><div class="ep-top"><span class="method m-post">POST</span><code>/v1/payouts</code></div><p>Send money 24x7 to bank accounts or UPI IDs over IMPS, NEFT, RTGS or UPI.</p><div class="params"><code>fund_account_id</code><code>amount</code><code>mode</code></div></div>
+      <div class="ep reveal d1"><div class="ep-top"><span class="method m-patch">PUT</span><code>/v1/routing/policies/{id}</code></div><p>Create or update a routing policy with conditions, priorities and fallbacks.</p><div class="params"><code>rules[]</code><code>default</code><code>version</code></div></div>
+      <div class="ep reveal"><div class="ep-top"><span class="method m-get">GET</span><code>/v1/settlements</code></div><p>List settlements with the payments, fees and taxes each one includes.</p><div class="params"><code>from</code><code>to</code><code>status</code></div></div>
+      <div class="ep reveal d1"><div class="ep-top"><span class="method m-post">POST</span><code>/v1/subscriptions</code></div><p>Create recurring billing on UPI AutoPay, eNACH or card mandates.</p><div class="params"><code>plan_id</code><code>mandate_type</code><code>total_count</code></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="webhooks">
+  <div class="dark-grid-bg"></div>
+  <div class="container" style="position:relative">
+    <div class="section-head reveal"><span class="kicker">Webhooks</span><h2>Signed, retried, reliable.</h2><p>Every event is signed with HMAC-SHA256 and retried with exponential backoff for up to 24 hours until your server returns 2xx.</p></div>
+    <div class="wh-layout reveal" id="wh-explorer">
+      <div class="wh-list" role="tablist" aria-label="Webhook events">
+        <button class="wh-btn" role="tab" aria-selected="true" data-wh="payment.captured"><b>payment.captured</b><small>Payment successful</small></button>
+        <button class="wh-btn" role="tab" aria-selected="false" data-wh="payment.failed"><b>payment.failed</b><small>All attempts failed</small></button>
+        <button class="wh-btn" role="tab" aria-selected="false" data-wh="routing.failover"><b>routing.failover</b><small>A gateway was taken out of the pool</small></button>
+        <button class="wh-btn" role="tab" aria-selected="false" data-wh="settlement.processed"><b>settlement.processed</b><small>Money sent to your bank</small></button>
+      </div>
+      <div class="code-window">
+        <div class="cw-bar" style="padding:12px 16px"><div class="cw-dots"><i></i><i></i><i></i></div><span style="font-family:var(--mono);font-size:13px;color:#93A9D6;flex:1">POST https://yourapp.com/webhooks/birdpe · <b id="wh-name" style="color:#fff">payment.captured</b></span></div>
+        <div class="code-body">
+<pre data-wh="payment.captured"><code>{
+  "id": "evt_3Lm9Qx72",
+  "type": "payment.captured",
+  "created_at": "2026-12-11T13:24:05Z",
+  "data": {
+    "payment_id": "pay_9Hx2Tk7",
+    "order_id": "ord_20931",
+    "amount": 1499000,
+    "currency": "INR",
+    "method": "upi",
+    "routed_to": "pg_a",
+    "attempts": 1,
+    "latency_ms": 182
+  }
+}</code></pre>
+<pre data-wh="payment.failed" hidden><code>{
+  "id": "evt_3Lm9Qx88",
+  "type": "payment.failed",
+  "data": {
+    "payment_id": "pay_9Hx2Tz1",
+    "amount": 249900,
+    "method": "card",
+    "attempts": [
+      { "gateway": "pg_b", "error": "issuer_declined" },
+      { "gateway": "pg_c", "error": "insufficient_funds" }
+    ],
+    "error_reason": "insufficient_funds"
+  }
+}</code></pre>
+<pre data-wh="routing.failover" hidden><code>{
+  "id": "evt_3Lm9R001",
+  "type": "routing.failover",
+  "data": {
+    "gateway": "pg_a",
+    "reason": "success_rate_below_threshold",
+    "observed_sr": 61.2,
+    "threshold": 90,
+    "rerouted_to": ["pg_b", "pg_c"],
+    "failover_ms": 38
+  }
+}</code></pre>
+<pre data-wh="settlement.processed" hidden><code>{
+  "id": "evt_3Lm9S114",
+  "type": "settlement.processed",
+  "data": {
+    "settlement_id": "setl_7Qp1",
+    "amount": 98214500,
+    "fees": 1718750,
+    "tax": 309375,
+    "utr": "HDFCN52026121100841",
+    "payments": 4182
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sdks">
+  <div class="container">
+    <div class="section-head reveal"><span class="kicker">SDKs &amp; plugins</span><h2>Works with your stack.</h2><p>Official server SDKs, mobile SDKs and e-commerce plugins.</p></div>
+    <div class="sdk-grid">
+      <div class="sdk reveal"><span class="sb" style="background:#3C873A">JS</span><div>Node.js<small>@birdpe/node</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#777BB3">PHP</span><div>PHP<small>birdpe/birdpe-php</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#3572A5">Py</span><div>Python<small>birdpe</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#B07219">Jv</span><div>Java<small>com.birdpe:sdk</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#00ADD8">Go</span><div>Go<small>birdpe-go</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#3DDC84;color:#00133D">An</span><div>Android<small>Kotlin / Java</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#0A0A0A">iOS</span><div>iOS<small>Swift</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#02569B">Fl</span><div>Flutter<small>birdpe_flutter</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#20232A;color:#61DAFB">RN</span><div>React Native<small>@birdpe/react-native</small></div></div>
+      <div class="sdk reveal"><span class="sb" style="background:#96588A">Wo</span><div>WooCommerce<small>Plugin</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-wrap">
+  <div class="container">
+    <div class="cta reveal">
+      <div><h2>Ready to build?</h2><p>Get sandbox keys and make your first test payment in minutes. Our integration engineers are on hand if you need help.</p></div>
+      <div class="cta-actions"><a class="btn btn-light btn-lg" href="contact.html">Get sandbox keys <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline-light btn-lg" href="mailto:support@birdpe.com">Email support</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="BirdPe home"><img src="assets/img/birdpe-logo-white.png" alt="BirdPe" width="720" height="202"></a>
+        <p>One payment gateway with smart routing across PGs, so Indian businesses get more successful payments and fewer outages.</p>
+        <div class="footer-contact">
+          <a href="mailto:hello@birdpe.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>hello@birdpe.com</a>
+          <a href="mailto:support@birdpe.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4.5" height="6.5" rx="1.5"/><rect x="17" y="13.5" width="4.5" height="6.5" rx="1.5"/><path d="M19 20a3 3 0 0 1-3 2h-3"/></svg>support@birdpe.com</a>
+        </div>
+      </div>
+      <div><h4>Products</h4><ul>
+        <li><a href="index.html#products">Payment Gateway</a></li>
+        <li><a href="routing.html">Smart Routing</a></li>
+        <li><a href="index.html#products">Settlements &amp; Payouts</a></li>
+        <li><a href="index.html#checkout">Checkout &amp; Links</a></li>
+        <li><a href="index.html#products">Subscriptions</a></li></ul></div>
+      <div><h4>Developers</h4><ul>
+        <li><a href="developers.html">Developer Hub</a></li>
+        <li><a href="developers.html#quickstart">Quickstart</a></li>
+        <li><a href="developers.html#reference">API Reference</a></li>
+        <li><a href="developers.html#webhooks">Webhooks</a></li>
+        <li><a href="developers.html#sdks">SDKs</a></li></ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Book a Demo</a></li>
+        <li><a href="contact.html">Contact Sales</a></li>
+        <li><a href="index.html#security">Security</a></li></ul></div>
+      <div><h4>Solutions</h4><ul>
+        <li><a href="contact.html">D2C &amp; Retail</a></li>
+        <li><a href="contact.html">SaaS &amp; Subscriptions</a></li>
+        <li><a href="contact.html">Travel &amp; Hospitality</a></li>
+        <li><a href="contact.html">NBFC &amp; Lending</a></li>
+        <li><a href="contact.html">Marketplaces</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 BirdPe. All rights reserved.</span>
+      <div class="footer-badges"><span>PCI-DSS Level 1</span><span>ISO 27001</span><span>256-bit TLS</span></div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

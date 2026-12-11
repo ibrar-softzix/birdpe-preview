@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Payment Routing — BirdPe</title>
+<meta name="description" content="Route every payment to the gateway most likely to succeed. Success-rate, cost and rule-based routing with zero-downtime failover.">
+<link rel="canonical" href="https://birdpe.com/routing.html">
+<meta name="theme-color" content="#001D55">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BirdPe">
+<meta property="og:title" content="Smart Payment Routing — BirdPe">
+<meta property="og:description" content="Route every payment to the gateway most likely to succeed. Success-rate, cost and rule-based routing with zero-downtime failover.">
+<meta property="og:url" content="https://birdpe.com/routing.html">
+<meta property="og:image" content="https://birdpe.com/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "BirdPe", "url": "https://birdpe.com", "logo": "https://birdpe.com/assets/img/birdpe-logo.png", "email": "hello@birdpe.com"}</script>
+</head>
+<body data-page="routing">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="BirdPe home"><img src="assets/img/birdpe-logo.png" alt="BirdPe" width="720" height="202"></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html#products">Products</a><a href="routing.html" aria-current="page">Smart Routing</a><a href="developers.html">Developers</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+    <div class="header-actions">
+      <a class="login" href="https://dashboard.birdpe.com/login">Login</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">Get Started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+  <div class="drawer-backdrop" data-close></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-top">
+      <img src="assets/img/birdpe-logo.png" alt="BirdPe" width="720" height="202">
+      <button class="drawer-close" type="button" aria-label="Close menu" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile"><a href="index.html#products">Products<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="routing.html" aria-current="page">Smart Routing<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="developers.html">Developers<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="pricing.html">Pricing<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="contact.html">Contact<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></nav>
+    <div class="drawer-actions">
+      <a class="btn btn-ghost" href="https://dashboard.birdpe.com/login">Login</a>
+      <a class="btn btn-primary" href="contact.html">Get Started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="drawer-meta">Questions? <a href="mailto:hello@birdpe.com">hello@birdpe.com</a></p>
+  </div>
+</div>
+<main id="main">
+<section class="page-hero dark-hero">
+  <div class="dark-grid-bg"></div>
+  <div class="container" style="position:relative">
+    <p class="breadcrumbs reveal"><a href="index.html" style="color:#93A9D6">Home</a> <span style="color:#5D74A6">/</span> <span style="color:#C9D6F2">Smart Routing</span></p>
+    <h1 class="reveal d1">Route every payment to the gateway that will <span class="grad-text">say yes</span>.</h1>
+    <p class="lead reveal d2">BirdPe's routing engine scores each payment in real time against live success rates, cost and latency across all your gateways, then sends it down the best path. If a gateway slows down, traffic moves elsewhere in milliseconds.</p>
+    <div class="hero-ctas reveal d2"><a class="btn btn-primary btn-lg" href="#builder">Try the rule builder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline-light btn-lg" href="contact.html">Book a Demo</a></div>
+    <div class="stat-row reveal d3">
+      <div class="stat" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)"><div class="v" style="color:#fff">+4.2%</div><div class="k" style="color:#93A9D6">average success-rate uplift</div></div>
+      <div class="stat" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)"><div class="v" style="color:#fff">&lt;5 ms</div><div class="k" style="color:#93A9D6">routing decision time</div></div>
+      <div class="stat" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)"><div class="v" style="color:#fff">38 ms</div><div class="k" style="color:#93A9D6">time to fail over</div></div>
+      <div class="stat" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)"><div class="v" style="color:#fff">Up to 18%</div><div class="k" style="color:#93A9D6">lower processing cost</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="builder">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Rule builder</span>
+      <h2>Set your routing rules in plain language.</h2>
+      <p>Choose a condition, a priority gateway and a fallback. BirdPe turns it into a versioned routing policy you can test in the sandbox and publish without a deploy.</p>
+    </div>
+    <div class="builder reveal" id="rule-builder">
+      <div class="builder-card">
+        <div class="bc-head"><h3>New routing rule</h3><span class="pill good">Sandbox</span></div>
+        <div class="bc-body">
+          <div class="rule-row">
+            <div><label class="lbl" for="rb-cond">Condition</label>
+              <select class="select" id="rb-cond">
+                <option>method = UPI</option><option>method = Card</option><option>method = NetBanking</option><option>card_network = RuPay</option><option>card_type = International</option><option>issuer_bank = HDFC</option><option>amount &gt; ₹50,000</option>
+              </select></div>
+            <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div><label class="lbl" for="rb-pri">Priority PG</label>
+              <select class="select" id="rb-pri"><option>PG-A</option><option selected>PG-B</option><option>PG-C</option></select></div>
+            <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div><label class="lbl" for="rb-fb">Fallback PG</label>
+              <select class="select" id="rb-fb"><option>PG-A</option><option>PG-B</option><option selected>PG-C</option></select></div>
+          </div>
+          <div class="sim-out" id="rb-msg" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg><span></span></div>
+          <div class="rule-tools">
+            <button class="btn btn-primary btn-sm" type="button" id="rb-add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Add rule</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="rb-reset">Reset</button>
+          </div>
+          <div class="rule-list" id="rule-list" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="json-card">
+        <div class="jh"><span>routing-policy.json</span><span class="pill" style="background:rgba(16,185,129,.16);color:#6EE7B7">Valid</span></div>
+        <pre><code id="rule-json" data-hl></code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-ice">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker">Strategies</span>
+      <h2>Mix and match routing strategies.</h2>
+      <p>Each one works out of the box. Combine them with rules to fit your payment mix.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="card reveal"><div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Success-rate routing</h3><p>Live success rates per method, bank, card network and BIN decide where each payment goes.</p></div>
+      <div class="card reveal d1"><div class="icon-tile navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3"/></svg></div><h3>Cost optimization</h3><p>Use the cheapest gateway that still meets your success-rate floor, and see savings on every payment.</p></div>
+      <div class="card reveal d2"><div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 21v-5h-5"/></svg></div><h3>Zero-downtime failover</h3><p>Health checks every second. A degraded gateway leaves the pool automatically and comes back gradually.</p></div>
+      <div class="card reveal"><div class="icon-tile navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0L5 8Zm14 0-2.5 6a3 3 0 0 0 5 0L19 8Z"/></svg></div><h3>Load balancing</h3><p>Weighted splits keep several gateways warm, avoid throttling and help you meet volume commitments.</p></div>
+      <div class="card reveal d1"><div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>Custom rules</h3><p>Route by amount, method, issuer, card type, customer segment or time of day, with priority ordering.</p></div>
+      <div class="card reveal d2"><div class="icon-tile navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2.5 20.5 6 17 9.5"/><path d="M3.5 11V9.5A3.5 3.5 0 0 1 7 6h13.5M7 21.5 3.5 18 7 14.5"/><path d="M20.5 13v1.5A3.5 3.5 0 0 1 17 18H3.5"/></svg></div><h3>Smart retries</h3><p>Soft declines are retried on the next best gateway in the same session, with no second checkout.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">How it works</span>
+      <h2>From payment to the best path in four steps.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="sn">01</span><h3>Connect your PGs</h3><p>Add the gateway accounts you already have, or use BirdPe's own acquiring.</p></div>
+      <div class="step reveal d1"><span class="sn">02</span><h3>Score in real time</h3><p>Every payment is scored on live success rate, latency and cost for its exact attributes.</p></div>
+      <div class="step reveal d2"><span class="sn">03</span><h3>Route &amp; retry</h3><p>The best gateway processes it. Soft failures retry on the fallback automatically.</p></div>
+      <div class="step reveal d3"><span class="sn">04</span><h3>Reconcile once</h3><p>One settlement report and one dashboard, whichever gateway handled the payment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-wrap">
+  <div class="container">
+    <div class="cta reveal">
+      <div><h2>See routing on your own payment data.</h2><p>Share a sample of anonymised transactions and we'll show you the success-rate uplift you can expect.</p></div>
+      <div class="cta-actions"><a class="btn btn-light btn-lg" href="contact.html">Book a Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-outline-light btn-lg" href="developers.html">Read the docs</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" aria-label="BirdPe home"><img src="assets/img/birdpe-logo-white.png" alt="BirdPe" width="720" height="202"></a>
+        <p>One payment gateway with smart routing across PGs, so Indian businesses get more successful payments and fewer outages.</p>
+        <div class="footer-contact">
+          <a href="mailto:hello@birdpe.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>hello@birdpe.com</a>
+          <a href="mailto:support@birdpe.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13.5" width="4.5" height="6.5" rx="1.5"/><rect x="17" y="13.5" width="4.5" height="6.5" rx="1.5"/><path d="M19 20a3 3 0 0 1-3 2h-3"/></svg>support@birdpe.com</a>
+        </div>
+      </div>
+      <div><h4>Products</h4><ul>
+        <li><a href="index.html#products">Payment Gateway</a></li>
+        <li><a href="routing.html">Smart Routing</a></li>
+        <li><a href="index.html#products">Settlements &amp; Payouts</a></li>
+        <li><a href="index.html#checkout">Checkout &amp; Links</a></li>
+        <li><a href="index.html#products">Subscriptions</a></li></ul></div>
+      <div><h4>Developers</h4><ul>
+        <li><a href="developers.html">Developer Hub</a></li>
+        <li><a href="developers.html#quickstart">Quickstart</a></li>
+        <li><a href="developers.html#reference">API Reference</a></li>
+        <li><a href="developers.html#webhooks">Webhooks</a></li>
+        <li><a href="developers.html#sdks">SDKs</a></li></ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Book a Demo</a></li>
+        <li><a href="contact.html">Contact Sales</a></li>
+        <li><a href="index.html#security">Security</a></li></ul></div>
+      <div><h4>Solutions</h4><ul>
+        <li><a href="contact.html">D2C &amp; Retail</a></li>
+        <li><a href="contact.html">SaaS &amp; Subscriptions</a></li>
+        <li><a href="contact.html">Travel &amp; Hospitality</a></li>
+        <li><a href="contact.html">NBFC &amp; Lending</a></li>
+        <li><a href="contact.html">Marketplaces</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 BirdPe. All rights reserved.</span>
+      <div class="footer-badges"><span>PCI-DSS Level 1</span><span>ISO 27001</span><span>256-bit TLS</span></div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
